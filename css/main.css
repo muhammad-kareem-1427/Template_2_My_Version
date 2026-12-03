@@ -624,3 +624,111 @@ header .container nav i:hover+ul {
 }
 
 /* End Video */
+
+/* Start About */
+
+.about {
+    padding-top: var(--main-padding);
+    overflow: hidden;
+}
+
+.about img {
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: -120px;
+    margin-top: -120px;
+    max-width: 100%;
+}
+
+@media (max-width : 767px) {
+    .about img {
+        bottom: -60px;
+        margin-top: -60px;
+    }
+}
+
+
+/* End About */
+
+/* Start Statistics */
+
+.statistics {
+    background-image: url(../images/blank-spiral-book-with-black-cover-brown-background.jpg);
+    background-size: cover;
+    padding-top: var(--main-padding);
+    padding-bottom: var(--main-padding);
+    position: relative;
+}
+
+.statistics::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgb(0 0 0 /50%);
+    height: 100%;
+    width: 100%;
+}
+
+.statistics .container {
+    position: relative;
+}
+
+.statistics .statistics-content {
+    display: flex;
+    justify-content: space-between;
+    background-color: var(--secondary-color);
+    padding: 50px;
+    flex-wrap: wrap;
+}
+
+.statistics .statistics-content .box {
+    text-align: center;
+    color: white;
+}
+
+.statistics .statistics-content .box i {
+    background-color: black;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    margin: 0 auto;
+}
+
+.statistics .statistics-content .box h3 {
+    margin: 20px 0;
+    font-size: 60px;
+}
+
+.statistics .statistics-content .box p {
+    font-size: 14px;
+}
+
+@media (max-width : 991px) {
+    .statistics .statistics-content .box {
+        flex-basis: 50%;
+    }
+
+    .statistics .statistics-content .box:first-child,
+    .statistics .statistics-content .box:nth-child(2) {
+        margin-bottom: 50px;
+    }
+}
+
+@media (max-width : 767px) {
+    .statistics .statistics-content .box {
+        flex-basis: 100%;
+    }
+
+    .statistics .statistics-content .box:not(:last-child) {
+        margin-bottom: 50px;
+        border-bottom: 1px solid white;
+        padding-bottom: 30px;
+    }
+}
+
+/* End Statistics */
