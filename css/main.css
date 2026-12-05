@@ -226,29 +226,6 @@ header .container nav i:hover+ul {
     width: 100%;
 }
 
-.landing .bullets {
-    position: absolute;
-    bottom: 0;
-    left: 50%;
-    transform: translateX(-50%);
-    margin-bottom: 30px;
-    display: flex;
-    justify-content: space-between;
-    width: 100px;
-}
-
-.landing .bullets li {
-    width: 20px;
-    height: 20px;
-    border-radius: 50%;
-    border: 1px solid #ccc;
-}
-
-.landing .bullets li.active {
-    background-color: var(--main-color);
-    border-color: var(--main-color);
-}
-
 .landing .landing-text {
     position: absolute;
     background-color: var(--secondary-color);
@@ -279,6 +256,18 @@ header .container nav i:hover+ul {
 .landing .landing-text .landing-text-content p {
     line-height: 2;
     font-size: 15px;
+}
+
+
+.landing .bullets {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-bottom: 30px;
+    display: flex;
+    justify-content: space-between;
+    width: 100px;
 }
 
 @media (max-width : 767px) {
@@ -732,3 +721,140 @@ header .container nav i:hover+ul {
 }
 
 /* End Statistics */
+
+/* Start Reviews */
+
+.reviews {
+    padding-top: var(--main-padding);
+    padding-bottom: var(--main-padding);
+}
+
+.reviews .container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.reviews .container .testimonials .heading,
+.reviews .container .skills .heading {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.reviews .container .testimonials .heading>h2,
+.reviews .container .skills .heading>h2 {
+    text-transform: uppercase;
+    font-weight: 500;
+    margin-bottom: 40px;
+}
+
+.reviews .container .testimonials .heading>p,
+.reviews .container .skills .heading>p {
+    color: var(--main-pcolor);
+    line-height: 2;
+}
+
+.reviews .container .testimonials {
+    position: relative;
+    flex-basis: 40%;
+}
+
+.reviews .container .testimonials .testimonials-content .box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 60px;
+}
+
+
+.reviews .container .testimonials .testimonials-content .box img {
+    width: 100px;
+    border-radius: 50%;
+}
+
+.reviews .container .testimonials .testimonials-content .box .box-text {
+    flex-basis: 65%;
+}
+
+.reviews .container .testimonials .testimonials-content .box .box-text p {
+    line-height: 2;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.reviews .container .testimonials .testimonials-content .box .box-text span {
+    color: var(--main-pcolor);
+    display: flex;
+    width: fit-content;
+    margin-left: auto;
+    margin-bottom: 15px;
+}
+
+.reviews .container .testimonials .testimonials-content .box .box-text hr {
+    border-color: var(--main-color);
+}
+
+.reviews .container .testimonials .bullets {
+    display: flex;
+    justify-content: space-between;
+    width: 100px;
+    margin: 50px auto 0;
+}
+
+.reviews .container .skills {
+    flex-basis: 40%;
+}
+
+
+.reviews .container .skills .skills-content .skills-box {
+    margin-bottom: 50px;
+}
+
+.reviews .container .skills .skills-content .skills-box h3 {
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.reviews .container .skills .skills-content .skills-box .progress-bar {
+    background-color: lightgray;
+    height: 30px;
+}
+
+.reviews .container .skills .skills-content .skills-box span.progress-of-bar {
+    position: relative;
+    height: inherit;
+    background-color: var(--main-color);
+    display: block;
+}
+
+.reviews .container .skills .skills-content .skills-box span.progress-of-bar::before {
+    content: attr(data-progress);
+    position: absolute;
+    top: -50px;
+    right: -24px;
+    background-color: black;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.reviews .container .skills .skills-content .skills-box span.progress-of-bar::after {
+    content: "";
+    position: absolute;
+    border: 10px solid;
+    border-color: black transparent transparent transparent;
+    top: -22px;
+    right: -9px;
+}
+
+@media (max-width : 991px) {
+    .reviews .container {
+        flex-direction: column;
+    }
+
+    .reviews .container .testimonials {
+        margin-bottom: 125px;
+    }
+}
+
+/* End Reviews */
