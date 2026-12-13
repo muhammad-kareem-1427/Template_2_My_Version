@@ -910,3 +910,100 @@ header .container nav i:hover+ul {
 }
 
 /* End Quote */
+
+/* Start Pricing */
+.pricing {
+    padding-top: var(--main-padding);
+    padding-bottom: var(--main-padding);
+}
+
+.pricing .container .pricing-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 30px;
+    margin-bottom: 75px;
+}
+
+.pricing .container .pricing-content .card {
+    text-align: center;
+    background-color: #fcfcfc;
+}
+
+.pricing .container .pricing-content .card .part-1 h2 {
+    font-weight: normal;
+    border-top: 1px solid var(--main-color);
+    padding: 25px 0;
+    text-transform: uppercase;
+}
+
+.pricing .container .pricing-content .card .part-1 .price {
+    font-size: 52px;
+    font-weight: 600;
+    display: block;
+    border-bottom: 1px solid var(--main-color);
+    padding-bottom: 25px;
+    position: relative;
+}
+
+.pricing .container .pricing-content .card .part-1 .price::before {
+    content: "$";
+    font-size: 24px;
+    position: absolute;
+    top: 0;
+    left: 70px;
+}
+
+.pricing .container .pricing-content .card .part-1 .price::after {
+    content: "/MO";
+    font-size: 20px;
+    position: absolute;
+    bottom: 20px;
+    right: 45px;
+}
+
+
+.pricing .container .pricing-content .card .part-2 div {
+    padding: 25px;
+    border-bottom: 1px solid var(--main-color);
+}
+
+.pricing .container .pricing-content .card .part-2 div:not(:last-child) {
+    width: 150px;
+    margin: 0 auto;
+}
+
+.pricing .container .pricing-content .card .part-3 {
+    padding: 25px 0;
+}
+
+.pricing .container .pricing-content .card .part-3 button {
+    padding: 10px 25px;
+    border: 1px solid var(--main-color);
+    background-color: white;
+}
+
+.pricing .container .pricing-contact {
+    text-align: center;
+}
+
+.pricing .container .pricing-contact p {
+    margin-bottom: 40px;
+    font-size: 18px;
+}
+
+.pricing .container .pricing-contact button {
+    border: none;
+    background-color: var(--main-color);
+    color: white;
+    padding: 15px 30px;
+}
+
+@media (min-width : 992px) and (max-width : 1199px) {
+    .pricing .container .pricing-content .card:last-child {
+        grid-column: span 3;
+        margin: 0 auto;
+        width: calc((100% / 3) - 20px);
+    }
+}
+
+/* End Pricing */
